@@ -1,0 +1,25 @@
+{
+  "id": "/play/zoo-loose/",
+  "name": "Zoo Loose: Keeper Chase",
+  "short_name": "Zoo Loose",
+  "description": "The animals got out! Run, jump, slide and swing through six habitats and net 30 runaways. Built for a controller, plays fully offline.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "landscape",
+  "background_color": "#1B2147",
+  "theme_color": "#1B2147",
+  "categories": ["games", "kids", "entertainment"],
+  "lang": "en",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "screenshots": [
+    { "src": "screenshots/tv-01.jpg", "sizes": "1280x720", "type": "image/jpeg", "form_factor": "wide", "label": "Pick a habitat while a live chase plays behind the menu" },
+    { "src": "screenshots/tv-03.jpg", "sizes": "1280x720", "type": "image/jpeg", "form_factor": "wide", "label": "Swing over Flamingo Lagoon at sunset" },
+    { "src": "screenshots/tv-07.jpg", "sizes": "1280x720", "type": "image/jpeg", "form_factor": "wide", "label": "Chase a red panda through the Night Zoo" }
+  ]
+}
